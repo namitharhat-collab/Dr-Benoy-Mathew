@@ -53,6 +53,7 @@ function serveAndCopyAssets() {
 }
 
 export default defineConfig({
+  base: '/orthodontics/',
   plugins: [react(), serveAndCopyAssets()],
   publicDir: false,
   server: {
