@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/webp" href="/assets/red-logo-.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You for Registering | Dr. Benoy Mathew Orthodontics</title>
+    <meta name="description" content="Thank you for taking the first step towards a confident smile with Lingual Orthodontics. Our team will contact you shortly on WhatsApp." />
+    
+    <!-- Preload Critical Header Logo -->
+    <link rel="preload" as="image" href="/assets/red-logo-.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Google Fonts: Plus Jakarta Sans Optimized Weights -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      // Ensure SPA router handles /thank-you route
+      if (!window.location.pathname.includes('thank-you') && !window.location.hash.includes('thank-you')) {
+        window.history.replaceState({}, '', '/thank-you');
+      }
+    </script>
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      if (!window.__metaPixelInitialized) {
+        window.__metaPixelInitialized = true;
+        fbq('init', '2068581107266612');
+        fbq('track', 'PageView');
+        window.__metaPixelInitialPageViewRoute = '/thank-you';
+      }
+    </script>
+    <!-- End Meta Pixel Code -->
+  </head>
+  <body class="bg-clinic-cream text-charcoal-900 font-sans antialiased selection:bg-brand-500 selection:text-white">
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2068581107266612&ev=PageView&noscript=1" /></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
