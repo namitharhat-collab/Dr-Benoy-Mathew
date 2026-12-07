@@ -1,0 +1,10 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dr-benoy-mathew-orthodontics",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./dist",
+    "base_path": "/orthodontics"
+  }
+}
