@@ -87,7 +87,7 @@ export default function TargetAudienceSection() {
                 {/* Visual Image */}
                 <div className="relative aspect-[4/4] sm:aspect-[4/5] overflow-hidden">
                   <img
-                    src="/assets/hero-lingual-smile.webp"
+                    src={`${import.meta.env.BASE_URL}assets/hero-lingual-smile.webp`}
                     alt="Adult smiling with full confidence and invisible lingual braces"
                     className="w-full h-full object-cover object-center"
                     loading="lazy"
