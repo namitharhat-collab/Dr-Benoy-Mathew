@@ -32,13 +32,8 @@ export default function Header() {
           {/* Logo - EXACT Original Brand Logo */}
           <a href="#" className="flex items-center group transition-transform focus:outline-none">
             <img 
-<<<<<<< HEAD
-  src={`${import.meta.env.BASE_URL}assets/red-logo-.webp`}
-  alt="Dr. Benoy Mathew - Orthodontist" 
-=======
-              src="/assets/red-logo-.webp" 
+              src={`${import.meta.env.BASE_URL}assets/red-logo-.webp`}
               alt="Dr. Benoy Mathew - Orthodontist" 
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
               className="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]"
               width="240"
               height="55"
@@ -59,22 +54,14 @@ export default function Header() {
             ))}
           </nav>
 
-<<<<<<< HEAD
-          {/* Right Action: Book Free Consultation Button */}
-=======
           {/* Right Action: Book Consultation Button */}
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
           <div className="hidden sm:flex items-center gap-3">
             <a
               href="#lead-form"
               onClick={handleFormClick}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow hover:shadow-lg transition-all duration-200 group cursor-pointer"
             >
-<<<<<<< HEAD
-              <span>Book Free Consultation</span>
-=======
               <span>Book Consultation</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
             </a>
           </div>
@@ -119,11 +106,7 @@ export default function Header() {
             onClick={handleFormClick}
             className="w-full py-3 px-4 rounded-xl text-center font-bold text-white bg-brand-500 hover:bg-brand-600 shadow-brand-glow flex items-center justify-center gap-2"
           >
-<<<<<<< HEAD
-            <span>Book Free Consultation</span>
-=======
             <span>Book Consultation</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
             <ArrowRight className="w-4 h-4" />
           </a>
         </div>

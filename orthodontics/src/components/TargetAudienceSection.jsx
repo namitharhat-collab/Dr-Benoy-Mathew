@@ -87,11 +87,7 @@ export default function TargetAudienceSection() {
                 {/* Visual Image */}
                 <div className="relative aspect-[4/4] sm:aspect-[4/5] overflow-hidden">
                   <img
-<<<<<<< HEAD
                     src={`${import.meta.env.BASE_URL}assets/hero-lingual-smile.webp`}
-=======
-                    src="/assets/hero-lingual-smile.webp"
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                     alt="Adult smiling with full confidence and invisible lingual braces"
                     className="w-full h-full object-cover object-center"
                     loading="lazy"

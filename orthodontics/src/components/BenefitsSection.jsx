@@ -126,11 +126,7 @@ export default function BenefitsSection() {
                 onClick={scrollToForm}
                 className="w-full py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm text-center text-white bg-brand-500 hover:bg-brand-600 shadow-brand-glow transition-all flex items-center justify-center gap-2 group cursor-pointer"
               >
-<<<<<<< HEAD
-                <span>Book Free Consultation</span>
-=======
                 <span>Book Consultation</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>

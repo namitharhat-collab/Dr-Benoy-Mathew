@@ -49,11 +49,7 @@ export default function EmotionalCTASection() {
               onClick={scrollToForm}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl font-bold text-base text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow hover:shadow-xl transition-all duration-200 group cursor-pointer"
             >
-<<<<<<< HEAD
-              <span>Book Your Free Consultation Today!</span>
-=======
               <span>Book Your Consultation Today!</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
           </div>

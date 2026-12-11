@@ -27,11 +27,7 @@ export default function TreatmentSection() {
             <div className="lg:col-span-8">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-soft-md bg-slate-50">
                 <img
-<<<<<<< HEAD
                   src={`${import.meta.env.BASE_URL}assets/lingual-vs-traditional-braces.webp`}
-=======
-                  src="/assets/lingual-vs-traditional-braces.webp"
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                   alt="Medical comparison showing Traditional Braces attached to outer teeth surfaces versus Lingual Braces hidden on the inner surface behind teeth"
                   className="w-full h-auto object-cover"
                   loading="lazy"
@@ -120,11 +116,7 @@ export default function TreatmentSection() {
                   onClick={scrollToForm}
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm text-white bg-brand-500 hover:bg-brand-600 shadow-brand-glow transition-all"
                 >
-<<<<<<< HEAD
-                  <span>Book Your Free Consultation</span>
-=======
                   <span>Book Your Consultation</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>

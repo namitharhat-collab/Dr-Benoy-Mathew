@@ -121,11 +121,7 @@ export function trackLead({ formLocation = 'hero', submissionKey } = {}) {
   return trackEvent(
     'Lead',
     {
-<<<<<<< HEAD
-      content_name: 'Free Lingual Orthodontics Consultation',
-=======
       content_name: 'Lingual Orthodontics Consultation',
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
       content_category: 'Lead Generation',
       form_location: formLocation
     },

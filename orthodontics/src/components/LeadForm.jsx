@@ -40,13 +40,8 @@ const FORM_FIELDS = [
 
 export default function LeadForm({ 
   id = "lead-form", 
-<<<<<<< HEAD
-  buttonText = "Book My Free Consultation", 
-  title = "Book Your Free Consultation",
-=======
   buttonText = "Book My Consultation", 
   title = "Book Your Consultation",
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
   subtitle = "Fill in the details below to schedule your personalized smile assessment.",
   variant = "hero",
   onSuccess
@@ -154,11 +149,7 @@ export default function LeadForm({
       <div className="mb-5">
         <div className="flex items-center gap-2 mb-1.5">
           <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-50 text-brand-600 border border-brand-200/60 uppercase tracking-wider">
-<<<<<<< HEAD
-            <Sparkles className="w-3 h-3 text-brand-500" /> Free Smile Assessment
-=======
             <Sparkles className="w-3 h-3 text-brand-500" /> Smile Assessment
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
           </span>
         </div>
         <h3 className="text-xl sm:text-2xl font-bold text-charcoal-900 tracking-tight">

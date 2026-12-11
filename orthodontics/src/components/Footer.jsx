@@ -15,11 +15,7 @@ export default function Footer() {
           <div className="md:col-span-5 space-y-4">
             <div className="bg-white p-2.5 rounded-xl inline-block shadow-sm">
               <img 
-<<<<<<< HEAD
                 src={`${import.meta.env.BASE_URL}assets/red-logo-.webp`}
-=======
-                src="/assets/red-logo-.webp" 
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 alt="Dr. Benoy Mathew - Orthodontist" 
                 className="h-10 w-auto object-contain"
                 width="220"
@@ -58,11 +54,7 @@ export default function Footer() {
           {/* Consultation Information */}
           <div className="md:col-span-3 space-y-3">
             <h4 className="text-xs font-bold uppercase tracking-wider text-white">
-<<<<<<< HEAD
-              Free Consultation
-=======
               Consultation
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
             </h4>
             <p className="text-xs text-slate-400 leading-relaxed">
               Book your personalized consultation to discuss your smile goals and suitability for lingual braces.
@@ -72,11 +64,7 @@ export default function Footer() {
                 onClick={scrollToForm}
                 className="text-xs font-bold text-brand-400 hover:text-brand-300 underline underline-offset-4 cursor-pointer"
               >
-<<<<<<< HEAD
-                Schedule Free Smile Assessment &rarr;
-=======
                 Schedule Smile Assessment &rarr;
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
               </button>
             </div>
           </div>

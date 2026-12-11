@@ -59,7 +59,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                 <div className="w-6 h-6 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center flex-shrink-0">
                   <EyeOff className="w-3.5 h-3.5" />
                 </div>
-                <span>100% Behind Teeth</span>
+                <span>100% Invisible</span>
               </div>
               <div className="flex items-center gap-2 text-xs font-semibold text-charcoal-700 bg-white/90 backdrop-blur-sm p-3 rounded-xl border border-slate-200/80 shadow-soft-sm">
                 <div className="w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
@@ -82,11 +82,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                 onClick={scrollToForm}
                 className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-bold text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow hover:shadow-lg transition-all duration-200 cursor-pointer"
               >
-<<<<<<< HEAD
-                <span>Book Your Free Consultation Today!</span>
-=======
                 <span>Book Your Consultation Today!</span>
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 <ArrowDown className="w-4 h-4" />
               </a>
             </div>
@@ -114,13 +110,8 @@ export default function HeroSection({ onLeadSubmitted }) {
               
               <LeadForm 
                 id="lead-form"
-<<<<<<< HEAD
-                buttonText="Book My Free Consultation"
-                title="Book Your Free Consultation"
-=======
                 buttonText="Book My Consultation"
                 title="Book Your Consultation"
->>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 subtitle="Fill in your details below to schedule your personalized smile assessment with Dr. Benoy Mathew."
                 variant="hero"
                 onSuccess={onLeadSubmitted}
