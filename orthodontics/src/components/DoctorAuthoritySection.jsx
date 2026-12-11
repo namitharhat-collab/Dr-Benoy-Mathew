@@ -22,8 +22,7 @@ export default function DoctorAuthoritySection() {
                 
                 {/* Doctor Photograph Container */}
                 <div className="relative mx-auto w-full aspect-square max-w-[340px] rounded-2xl overflow-hidden shadow-soft-md border border-slate-200/90 bg-slate-100 group">
-                  <img
-                    src="/assets/dr-benoy-mathew.webp"
+                  src={`${import.meta.env.BASE_URL}assets/dr-benoy-mathew.webp`}
                     alt="Dr. Benoy Mathew - Specialized Orthodontist"
                     className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
