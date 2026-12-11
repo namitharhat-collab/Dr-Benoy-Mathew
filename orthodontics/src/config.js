@@ -13,7 +13,11 @@ export const CONFIG = {
   GOOGLE_SHEET_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbwQ95iIuRsPuL79jGAwNYpnmLqqXDoJ7RuopTZpc1lup6FIfkV4Tq0uvhKBN5keQDl_/exec",
 
   // Default WhatsApp message template
+<<<<<<< HEAD
   WHATSAPP_MESSAGE: "Hello Dr. Benoy Mathew, I would like to book a free consultation for Lingual Orthodontics (invisible braces behind the teeth).",
+=======
+  WHATSAPP_MESSAGE: "Hello Dr. Benoy Mathew, I would like to book a consultation for Lingual Orthodontics (invisible braces behind the teeth).",
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
   
   // Navigation anchors
   NAV_LINKS: [
@@ -64,7 +68,11 @@ export const submitLead = async (leadData) => {
     setTimeout(() => {
       resolve({
         success: true,
+<<<<<<< HEAD
         message: "Thank you! Your free consultation request has been received.",
+=======
+        message: "Thank you! Your consultation request has been received.",
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
         data: payload
       });
     }, 500);

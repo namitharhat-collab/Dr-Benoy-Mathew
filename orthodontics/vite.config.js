@@ -53,7 +53,10 @@ function serveAndCopyAssets() {
 }
 
 export default defineConfig({
+<<<<<<< HEAD
   base: '/orthodontics/',
+=======
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
   plugins: [react(), serveAndCopyAssets()],
   publicDir: false,
   server: {

@@ -74,7 +74,11 @@ export default function ThankYouPage({ onBackToHome }) {
                 Thank you for taking the first step towards a confident smile with Lingual Orthodontics.
               </p>
               <p>
+<<<<<<< HEAD
                 Our team will contact you shortly on your registered WhatsApp number to assist you with your free consultation.
+=======
+                Our team will contact you shortly on your registered WhatsApp number to assist you with your consultation.
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
               </p>
               <p className="pt-2">
                 We look forward to connecting with you!

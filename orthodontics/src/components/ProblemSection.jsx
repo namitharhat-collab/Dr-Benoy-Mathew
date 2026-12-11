@@ -21,7 +21,11 @@ export default function ProblemSection() {
               
               <div className="rounded-2xl overflow-hidden shadow-soft-lg border border-slate-200/90 bg-white">
                 <img
+<<<<<<< HEAD
   src={`${import.meta.env.BASE_URL}assets/editorial-confident-adult.webp`}
+=======
+                  src="/assets/editorial-confident-adult.webp"
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                   alt="Confident working professional adult smiling naturally at work without visible braces"
                   className="w-full h-[460px] sm:h-[500px] object-cover object-top"
                   loading="lazy"

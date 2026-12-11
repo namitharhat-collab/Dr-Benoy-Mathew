@@ -21,6 +21,7 @@ export default function DoctorAuthoritySection() {
               <div className="bg-white rounded-3xl p-6 sm:p-7 shadow-soft-xl border border-slate-200/90 text-center">
                 
                 {/* Doctor Photograph Container */}
+<<<<<<< HEAD
                 
 <div className="relative mx-auto w-full aspect-square max-w-[340px] rounded-2xl overflow-hidden shadow-soft-md border border-slate-200/90 bg-slate-100 group">
   <img
@@ -37,6 +38,18 @@ export default function DoctorAuthoritySection() {
 
 
 
+=======
+                <div className="relative mx-auto w-full aspect-square max-w-[340px] rounded-2xl overflow-hidden shadow-soft-md border border-slate-200/90 bg-slate-100 group">
+                  <img
+                    src="/assets/dr-benoy-mathew.webp"
+                    alt="Dr. Benoy Mathew - Specialized Orthodontist"
+                    className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    width="600"
+                    height="600"
+                  />
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
 
                   {/* Gradient vignette */}
                   <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950/70 via-transparent to-transparent pointer-events-none" />
@@ -129,7 +142,11 @@ export default function DoctorAuthoritySection() {
                 onClick={scrollToForm}
                 className="inline-flex items-center gap-2.5 px-6 py-4 rounded-xl font-bold text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow hover:shadow-lg transition-all duration-200 group cursor-pointer"
               >
+<<<<<<< HEAD
                 <span>Book Your Free Consultation Now!</span>
+=======
+                <span>Book Your Consultation Now!</span>
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>

@@ -34,7 +34,11 @@ export default function MobileBottomBar() {
           className="flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
         >
           <Sparkles className="w-4 h-4 text-brand-200 animate-pulse" />
+<<<<<<< HEAD
           <span>Book Free Consultation</span>
+=======
+          <span>Book Consultation</span>
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
           <ArrowRight className="w-4 h-4" />
         </a>
       </div>

@@ -82,7 +82,11 @@ export default function HeroSection({ onLeadSubmitted }) {
                 onClick={scrollToForm}
                 className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-bold text-white bg-brand-500 hover:bg-brand-600 active:bg-brand-700 shadow-brand-glow hover:shadow-lg transition-all duration-200 cursor-pointer"
               >
+<<<<<<< HEAD
                 <span>Book Your Free Consultation Today!</span>
+=======
+                <span>Book Your Consultation Today!</span>
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 <ArrowDown className="w-4 h-4" />
               </a>
             </div>
@@ -110,8 +114,13 @@ export default function HeroSection({ onLeadSubmitted }) {
               
               <LeadForm 
                 id="lead-form"
+<<<<<<< HEAD
                 buttonText="Book My Free Consultation"
                 title="Book Your Free Consultation"
+=======
+                buttonText="Book My Consultation"
+                title="Book Your Consultation"
+>>>>>>> d99b50b (Remove free consultation references from orthodontics page)
                 subtitle="Fill in your details below to schedule your personalized smile assessment with Dr. Benoy Mathew."
                 variant="hero"
                 onSuccess={onLeadSubmitted}
