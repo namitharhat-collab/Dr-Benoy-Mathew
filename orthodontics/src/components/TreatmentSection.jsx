@@ -27,7 +27,7 @@ export default function TreatmentSection() {
             <div className="lg:col-span-8">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-soft-md bg-slate-50">
                 <img
-                  src="/assets/lingual-vs-traditional-braces.webp"
+                  src={`${import.meta.env.BASE_URL}assets/lingual-vs-traditional-braces.webp`}
                   alt="Medical comparison showing Traditional Braces attached to outer teeth surfaces versus Lingual Braces hidden on the inner surface behind teeth"
                   className="w-full h-auto object-cover"
                   loading="lazy"
