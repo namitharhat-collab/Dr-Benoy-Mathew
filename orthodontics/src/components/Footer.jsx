@@ -15,7 +15,7 @@ export default function Footer() {
           <div className="md:col-span-5 space-y-4">
             <div className="bg-white p-2.5 rounded-xl inline-block shadow-sm">
               <img 
-                src="/assets/red-logo-.webp" 
+                src={`${import.meta.env.BASE_URL}assets/red-logo-.webp`}
                 alt="Dr. Benoy Mathew - Orthodontist" 
                 className="h-10 w-auto object-contain"
                 width="220"
