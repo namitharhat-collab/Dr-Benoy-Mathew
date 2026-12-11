@@ -32,8 +32,8 @@ export default function Header() {
           {/* Logo - EXACT Original Brand Logo */}
           <a href="#" className="flex items-center group transition-transform focus:outline-none">
             <img 
-              src="/assets/red-logo-.webp" 
-              alt="Dr. Benoy Mathew - Orthodontist" 
+  src={`${import.meta.env.BASE_URL}assets/red-logo-.webp`}
+  alt="Dr. Benoy Mathew - Orthodontist" 
               className="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]"
               width="240"
               height="55"
